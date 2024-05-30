@@ -1,38 +1,32 @@
 import React from "react";
-import Header from "@/components/header";
-import {Button} from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 const Showcase = () => {
-    return (
-        <section
-            className={
-                "bg-home-showcase bg-no-repeat bg-cover w-full relative min-h-screen"
-            }
-        >
-            <div
-                className={
-                    "top-0 left-0 right-0 bottom-0 absolute bg-neutral-950/60 v-stack"
-                }
-            >
-                <Header/>
-                <section
-                    className={
-                        "container grow v-stack items-center justify-center space-y-4"
-                    }
-                >
-                    <h1 className={"h1 text-white text-7xl text-center"}>
-                        The most Intriguing SPACE for{" "}
-                        <span className={"h1 text-7xl text-primary"}>Web3</span> Gaming and
-                        Entertainment
-                    </h1>
-                    <h3 className={"text-white h3"}>
-                        Experience the new frontier of gaming, metaverse and awesome content
-                    </h3>
-                    <Button size={'lg'} className={'font-semibold'}>Join the waitlist</Button>
-                </section>
-            </div>
-        </section>
-    );
+  return (
+    <section
+      className={
+        "container min-h-[80vh] pb-32 v-stack lg:h-stack items-center justify-between space-y-20 lg:space-y-0 lg:space-x-10"
+      }
+    >
+      <section className={"grow v-stack items-start justify-center space-y-6"}>
+        <h2 className={"h2 lg:text-7xl"}>
+          The most Intriguing SPACE for{" "}
+          <span className={"h2 lg:text-7xl text-primary"}>Web3</span> Gaming and
+          Entertainment
+        </h2>
+        <h3 className={"h3"}>
+          Experience the new frontier of gaming, metaverse and awesome content
+        </h3>
+        <Button size={"lg"} className={"font-semibold"}>
+          Join the waitlist
+        </Button>
+      </section>
+      <aside>
+        <Image src={"/showcase.png"} width={500} height={500} alt={"app"} />
+      </aside>
+    </section>
+  );
 };
 
 export default Showcase;

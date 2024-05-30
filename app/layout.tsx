@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { Montserrat, Montserrat_Alternates } from "next/font/google";
 import "./globals.css";
+import Footer from "@/components/footer";
+import Header from "@/components/header";
+import React from "react";
+import HeaderMobile from "@/components/header-mobile";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -23,8 +27,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${montserrat.className}`}>
+      <body className={`${montserrat.className} bg-[#CECECF]`}>
+        <Header />
+        <HeaderMobile />
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );

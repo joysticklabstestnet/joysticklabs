@@ -78,6 +78,7 @@ const config = {
       },
       backgroundImage: {
         "home-showcase": "url('/showcase-bg.png')",
+        roadmap: "url('/controller.png)",
       },
     },
   },
