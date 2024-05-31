@@ -58,7 +58,7 @@ const Footer = () => {
               <div
                 key={d.id}
                 className={
-                  "bg-[#A2A2A2] rounded-full w-14 h-14 lg:w-16 lgh-16 h-stack items-center justify-center border-t border-t-white"
+                  "bg-[#A2A2A2] rounded-full w-14 h-14 lg:w-16 lg:h-16 h-stack items-center justify-center border-t border-t-white"
                 }
               >
                 <Link href={d.link} target={"_blank"}>
