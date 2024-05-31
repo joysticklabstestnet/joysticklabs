@@ -17,7 +17,7 @@ const montserratAlt = Montserrat_Alternates({
 
 export const metadata: Metadata = {
   title: "Joystick Labs",
-  description: "",
+  description: "The most Intriguing SPACE for Web3 Gaming and Entertainment",
 };
 
 export default function RootLayout({
