@@ -16,9 +16,9 @@ const Showcase = () => {
     >
       <Waitlist isOpen={isOpen} onClose={() => setIsOpen(false)} />
       <section className={"grow v-stack items-start justify-center space-y-6"}>
-        <h2 className={"h2 lg:text-7xl"}>
+        <h2 className={"h2 lg:text-6xl"}>
           The most Intriguing SPACE for{" "}
-          <span className={"h2 lg:text-7xl text-primary"}>Web3</span> Gaming and
+          <span className={"h2 lg:text-6xl text-primary"}>Web3</span> Gaming and
           Entertainment
         </h2>
         <h3 className={"h3"}>
@@ -33,7 +33,7 @@ const Showcase = () => {
         </Button>
       </section>
       <aside>
-        <Image src={"/showcase.png"} width={500} height={500} alt={"app"} />
+        <Image src={"/showcase.png"} width={700} height={700} alt={"app"} />
       </aside>
     </section>
   );
