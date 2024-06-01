@@ -123,7 +123,7 @@ const Waitlist = ({ isOpen, onClose }: Props) => {
           <span>Join our community</span>
           <div className={"h-stack items-center space-x-4"}>
             {socials.map((s) => (
-              <Link key={s.id} href={s.link}>
+              <Link key={s.id} href={s.link} target={"_blank"}>
                 <Image src={s.icon} width={30} height={30} alt={s.name} />
               </Link>
             ))}
