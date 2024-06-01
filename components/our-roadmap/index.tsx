@@ -98,7 +98,9 @@ const OurRoadmap = () => {
             ))}
           </div>
           <div className={"v-stack space-y-2"}>
-            <span className={"text-primary pl-6 font-semibold"}>Phase One</span>
+            <span className={"text-primary pl-6 font-semibold"}>
+              Phase Three
+            </span>
             {phaseThree.map((d) => (
               <div key={d} className={"h-stack items-center space-x-2"}>
                 <Image
