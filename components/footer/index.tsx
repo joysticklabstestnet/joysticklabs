@@ -15,7 +15,7 @@ export const socials = [
   {
     id: nanoid(),
     name: "instagram",
-    link: "#!",
+    link: "https://www.instagram.com/joystick_labs/",
     icon: "/instagram.png",
   },
   {

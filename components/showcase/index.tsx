@@ -18,8 +18,8 @@ const Showcase = () => {
       <section className={"grow v-stack items-start justify-center space-y-6"}>
         <h2 className={"h2 lg:text-6xl"}>
           The most Intriguing SPACE <br /> for
-          <span className={"h2 lg:text-6xl text-primary"}>Web3</span> Gaming and
-          Entertainment
+          <span className={"h2 lg:text-6xl text-primary"}> Web3</span> Gaming
+          and Entertainment
         </h2>
         <h3 className={"h3"}>
           Experience the new frontier of gaming, metaverse and awesome content
