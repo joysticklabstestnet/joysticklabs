@@ -33,7 +33,7 @@ const Showcase = () => {
         </Button>
       </section>
       <aside>
-        <Image src={"/showcase.png"} width={800} height={800} alt={"app"} />
+        <Image src={"/showcase.png"} width={700} height={700} alt={"app"} />
       </aside>
     </section>
   );
