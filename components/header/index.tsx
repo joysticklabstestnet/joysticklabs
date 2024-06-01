@@ -17,7 +17,7 @@ const Header = () => {
   return (
     <header
       className={
-        "container py-10 hidden lg:h-stack items-center justify-between"
+        "container py-6 hidden lg:h-stack items-center justify-between"
       }
     >
       <Link href={"/"}>

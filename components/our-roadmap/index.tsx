@@ -26,7 +26,7 @@ const OurRoadmap = () => {
 
       <section
         className={
-          "h-stack space-x-10 lg:space-x-32 -stretch justify-center z-10"
+          "h-stack space-x-10 lg:space-x-36 items-stretch justify-center z-10 px-3"
         }
       >
         <section className={"grid grid-cols-1 gap-y-36"}>
@@ -72,7 +72,7 @@ const OurRoadmap = () => {
             .fill("x")
             .map((_, i) => (
               <div key={i} className={"v-stack space-y-3"}>
-                <div className={"w-2 lg:w-3 h-40 rounded-lg bg-black"}></div>
+                <div className={"w-2 lg:w-3 h-52 rounded-lg bg-black"}></div>
                 <div
                   className={"w-2 lg:w-3 h-2 lg:h-3 rounded-full bg-black"}
                 ></div>
@@ -120,14 +120,14 @@ const OurRoadmap = () => {
 
       <div
         className={
-          "absolute v-stack items-center justify-center top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-30 min-w-[50vh]"
+          "absolute v-stack items-center justify-center top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-30 min-w-[60vh]"
         }
       >
         <Image
           src={"/controller.png"}
           alt={"controller"}
-          width={1600}
-          height={1600}
+          width={2000}
+          height={2000}
         />
       </div>
     </section>
