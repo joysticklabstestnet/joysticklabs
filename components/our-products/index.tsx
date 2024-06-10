@@ -1,6 +1,9 @@
+"use client";
+
 import React from "react";
 import Image from "next/image";
 import { nanoid } from "nanoid";
+import { motion } from "framer-motion";
 
 const data = [
   {
@@ -32,20 +35,28 @@ const OurProducts = () => {
       <h1 className={"text-center text-primary h1 text-4xl"}>OUR PRODUCTS</h1>
 
       <section className={"grid grid-cols-1 lg:grid-cols-3 gap-10"}>
-        {data.map((d) => (
-          <div
+        {data.map((d, index) => (
+          <motion.div
             key={d.id}
-            className={
-              "border border-gray-500 bg-gray-500/10 v-stack space-y-7 p-7 rounded-3xl"
-            }
+            initial={{ opacity: 0, scale: 0 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0 }}
+            transition={{ delay: 0 + index * 0.5 }}
+            className="flex items-stretch"
           >
-            <div className={"h-fit w-fit p-7 bg-gray-950 rounded-3xl"}>
-              <Image src={d.image} width={60} height={60} alt={d.title} />
-            </div>
+            <div
+              className={
+                "border border-gray-500 bg-gray-500/10 v-stack space-y-7 p-7 rounded-3xl"
+              }
+            >
+              <div className={"h-fit w-fit p-7 bg-gray-950 rounded-3xl"}>
+                <Image src={d.image} width={60} height={60} alt={d.title} />
+              </div>
 
-            <span className={"text-xl font-semibold"}>{d.title}</span>
-            <p className={"font-medium"}>{d.content}</p>
-          </div>
+              <span className={"text-xl font-semibold"}>{d.title}</span>
+              <p className={"font-medium"}>{d.content}</p>
+            </div>
+          </motion.div>
         ))}
       </section>
     </section>
