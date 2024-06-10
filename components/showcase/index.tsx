@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Waitlist from "@/components/waitlist";
+import ShowcaseSlides from "../showcase-slides";
 
 const Showcase = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -11,17 +12,21 @@ const Showcase = () => {
   return (
     <section
       className={
-        "container min-h-[80vh] pb-32 v-stack lg:h-stack items-center justify-between space-y-20 lg:space-y-0 lg:space-x-10"
+        "container min-h-[80vh] pb-32 v-stack lg:h-stack items-center justify-between space-y-20 lg:space-y-0 lg:space-x-14"
       }
     >
       <Waitlist isOpen={isOpen} onClose={() => setIsOpen(false)} />
-      <section className={"grow v-stack items-start justify-center space-y-6"}>
-        <h2 className={"h2 lg:text-6xl"}>
-          The most Intriguing SPACE <br /> for
-          <span className={"h2 lg:text-6xl text-primary"}> Web3</span> Gaming
-          and Entertainment
+      <section
+        className={
+          "grow v-stack items-start lg:w-[60%] w-full justify-center space-y-6"
+        }
+      >
+        <h2 className={"h2 lg:text-5xl !leading-snug tracking-wider font-bold"}>
+          The most Intriguing SPACE for
+          <span className={"text-primary"}> Web3</span> Gaming and
+          Entertainment.
         </h2>
-        <h3 className={"h3"}>
+        <h3 className={"h3 tracking-wider leading-9"}>
           Experience the new frontier of gaming, metaverse and awesome content
         </h3>
         <Button
@@ -32,8 +37,9 @@ const Showcase = () => {
           Join the waitlist
         </Button>
       </section>
-      <aside>
-        <Image src={"/showcase.png"} width={700} height={700} alt={"app"} />
+
+      <aside className="lg:w-[40%] w-full">
+        <ShowcaseSlides />
       </aside>
     </section>
   );
