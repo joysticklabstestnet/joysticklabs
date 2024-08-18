@@ -25,8 +25,13 @@ const data = [
   },
   {
     id: nanoid(),
-    name: "pastel",
-    image: "/pastel.png",
+    name: "trikon.png",
+    image: "/trikon.png",
+  },
+  {
+    id: nanoid(),
+    name: "nexal",
+    image: "/nexal.png",
   },
 ];
 
@@ -41,7 +46,7 @@ const PoweredBy = () => {
             src={d.image}
             alt={d.name}
             key={d.id}
-            width={200}
+            width={150}
             height={100}
           />
         ))}
